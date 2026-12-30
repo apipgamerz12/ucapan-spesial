@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2a1025">
+<title>Untuk Princess Kecill ♡ — 2027</title>
+<style>
+  :root { --pink:#ffd5e7; --rose:#ff8fba; --gold:#f6d58a; --cream:#fff7f0; --ink:#35152f; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body {
+    margin:0; min-height:100vh; color:var(--cream);
+    font-family: Georgia, "Times New Roman", serif;
+    background:
+      radial-gradient(ellipse at 15% 15%, rgba(255,143,186,.20), transparent 35%),
+      radial-gradient(ellipse at 85% 75%, rgba(246,213,138,.13), transparent 34%),
+      linear-gradient(145deg,#170d20,#35152f 52%,#1d1028);
+    overflow-x:hidden;
+  }
+  body::before {
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.28;
+    background-image:radial-gradient(#fff 1px,transparent 1.5px);
+    background-size:47px 47px;
+    mask-image:linear-gradient(to bottom,black,transparent 90%);
+  }
+  .screen { min-height:100svh; display:grid; place-items:center; padding:28px 18px; position:relative; }
+  .intro { text-align:center; width:min(100%,600px); z-index:1; }
+  .eyebrow { color:var(--gold); letter-spacing:.23em; text-transform:uppercase; font:11px/1.8 Arial,sans-serif; }
+  h1,h2,p { margin-top:0; }
+  .intro h1 { font-size:clamp(2.2rem,8vw,4.8rem); line-height:1.05; font-weight:normal; margin:16px 0 12px; }
+  .intro h1 span { color:var(--pink); font-style:italic; }
+  .intro p { color:#f5dce9; line-height:1.8; font:14px/1.8 Arial,sans-serif; }
+  .gift-wrap { margin:32px auto 24px; width:190px; height:170px; position:relative; cursor:pointer; }
+  .gift { position:absolute; bottom:0; left:15px; width:160px; height:112px; border-radius:8px 8px 13px 13px;
+    background:linear-gradient(110deg,#b72e68,#ef6999 50%,#a51f59); box-shadow:0 20px 45px #08040b88; }
+  .gift::before { content:""; position:absolute; top:0; bottom:0; left:66px; width:27px; background:linear-gradient(90deg,#f7d88f,#fff0bc,#d9a64c); }
+  .lid { position:absolute; z-index:2; top:34px; left:5px; width:180px; height:34px; border-radius:7px;
+    background:linear-gradient(#ff9bc2,#d8427b); transform-origin:15px 30px; transition:transform .9s cubic-bezier(.2,.8,.2,1); box-shadow:0 8px 14px #08040b55; }
+  .lid::before { content:""; position:absolute; left:76px; top:0; width:27px; height:34px; background:linear-gradient(90deg,#f7d88f,#fff0bc,#d9a64c); }
+  .bow { position:absolute; z-index:3; top:5px; left:67px; width:56px; height:40px; transition:transform .9s, opacity .6s; }
+  .bow::before,.bow::after { content:""; position:absolute; width:30px; height:25px; border:7px solid var(--gold); border-radius:80% 15% 80% 20%; }
+  .bow::before { left:0; transform:rotate(22deg); } .bow::after { right:0; transform:scaleX(-1) rotate(22deg); }
+  .gift-wrap.open .lid { transform:translate(-25px,-75px) rotate(-22deg); }
+  .gift-wrap.open .bow { transform:translate(-35px,-65px) rotate(-20deg); opacity:0; }
+  .gift-wrap.open .gift { animation:glow 1.2s ease; }
+  @keyframes glow { 50% { box-shadow:0 0 60px #ff8fba99,0 20px 45px #08040b88; } }
+  .button { border:1px solid #f6d58a99; color:#35152f; background:linear-gradient(135deg,#ffe6ad,#f4c96d); border-radius:999px;
+    padding:15px 25px; font:700 13px Arial,sans-serif; letter-spacing:.04em; cursor:pointer; box-shadow:0 8px 28px #0003; transition:transform .2s,filter .2s; }
+  .button:hover { transform:translateY(-2px); filter:brightness(1.06); }
+  .hint { font:11px Arial,sans-serif!important; color:#d9b8ce!important; margin-top:14px; }
+  #letter { display:none; width:min(100%,850px); margin:0 auto; padding:68px 20px 80px; position:relative; z-index:1; animation:appear 1s ease both; }
+  #letter.visible { display:block; }
+  @keyframes appear { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+  .letter-head { text-align:center; margin-bottom:42px; }
+  .letter-head .year { color:var(--gold); font:12px Arial,sans-serif; letter-spacing:.35em; }
+  .letter-head h2 { font-size:clamp(2.2rem,8vw,4.6rem); font-weight:normal; line-height:1.08; margin:16px 0; }
+  .letter-head h2 em { color:var(--pink); }
+  .letter-head p { color:#f5dce9; font:14px/1.8 Arial,sans-serif; }
+  .letter-card { max-width:680px; margin:0 auto 54px; padding:clamp(24px,5vw,44px); border:1px solid #f6d58a45; border-radius:24px;
+    background:linear-gradient(135deg,#ffffff0d,#ffffff04); box-shadow:0 25px 75px #08040b33; backdrop-filter:blur(8px); }
+  .letter-card p { color:#f9eaf1; font-size:clamp(16px,2.5vw,18px); line-height:1.95; margin-bottom:18px; }
+  .signature { color:var(--gold)!important; font-style:italic; text-align:right; margin:28px 0 0!important; }
+  .photos-title { text-align:center; font-size:clamp(1.8rem,5vw,2.6rem); font-weight:normal; margin-bottom:10px; }
+  .photos-sub { text-align:center; color:#e7cddd; font:12px/1.7 Arial,sans-serif; margin-bottom:28px; }
+  .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; max-width:680px; margin:0 auto; }
+  .polaroid { padding:10px 10px 16px; background:#fff8f1; color:#5a2846; transform:rotate(var(--tilt)); box-shadow:0 14px 35px #0004; transition:transform .25s; }
+  .polaroid:hover { transform:rotate(0deg) translateY(-5px); }
+  .photo { aspect-ratio:4/5; width:100%; display:block; object-fit:cover; background:linear-gradient(145deg,#f6c9dc,#f3dba7); color:#5a2846; }
+  .photo-caption { text-align:center; font-size:13px; padding:12px 3px 0; font-style:italic; }
+  .footer { text-align:center; color:#dcbdd0; font:11px/1.9 Arial,sans-serif; padding:45px 0 0; }
+  .heart { display:inline-block; color:#ff91bc; animation:beat 1.5s infinite; }
+  @keyframes beat { 50% { transform:scale(1.2); } }
+  .music-pill { display:none; position:fixed; right:14px; bottom:14px; z-index:5; border:1px solid #f6d58a55; background:#291326e8; color:var(--cream); border-radius:999px; padding:10px 14px; font:11px Arial,sans-serif; backdrop-filter:blur(10px); }
+  .music-pill.visible { display:block; }
+  .music-pill button { background:none; color:var(--gold); border:0; cursor:pointer; font:inherit; margin-left:8px; }
+  .sparkle { position:absolute; color:var(--gold); opacity:.8; animation:twinkle 3s infinite ease-in-out; }
+  @keyframes twinkle { 50% { opacity:.25; transform:scale(.75); } }
+  @media(max-width:460px) { .gallery { gap:12px; } .polaroid { padding:7px 7px 12px; } .photo-caption { font-size:11px; } .gift-wrap { transform:scale(.9); margin:25px auto 15px; } }
+  @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; scroll-behavior:auto!important; transition:none!important; } }
+</style>
+</head>
+<body>
+<section class="screen" id="opening">
+  <span class="sparkle" style="top:15%;left:14%;font-size:23px">✦</span>
+  <span class="sparkle" style="top:22%;right:13%;font-size:17px;animation-delay:.8s">✧</span>
+  <span class="sparkle" style="bottom:17%;left:20%;font-size:14px;animation-delay:1.2s">✦</span>
+  <div class="intro">
+    <div class="eyebrow">a little gift, made with love</div>
+    <h1>Untuk <span>Princess Kecill</span></h1>
+    <p>Ada sedikit hadiah dari ABG buat adekkk.<br>Pelan-pelan bukanya, yaa… ♡</p>
+    <div class="gift-wrap" id="gift" aria-label="Kotak hadiah">
+      <div class="bow"></div><div class="lid"></div><div class="gift"></div>
+    </div>
+    <button class="button" id="openBtn">Buka Box-nya ♡</button>
+    <p class="hint">dibuat khusus untuk seseorang yang spesial</p>
+  </div>
+</section>
+
+<main id="letter">
+  <header class="letter-head">
+    <div class="year">01 JANUARI · 2027</div>
+    <h2>Selamat Tahun Baru<br><em>2027 yaa, adekkk!</em></h2>
+    <p>Untuk Princess Kecill, dari ABG <span class="heart">♥</span></p>
+  </header>
+
+  <article class="letter-card">
+    <p>Haii, Princess Kecill 🤍</p>
+    <p>Selamat tahun baru yaa, adekkk. Nggak kerasa kita udah sampai di tahun yang baru lagi. ABG cuma mau bilang makasih karena udah jadi bagian dari hari-hari ABG dan ngasih banyak alasan buat senyum.</p>
+    <p>Di tahun 2027 ini, ABG berharap semoga adekkk selalu sehat, lebih sering bahagia, dimudahkan semua urusannya, dan satu per satu hal yang adekkk impikan bisa tercapai. Kalau nanti ada hari yang capek atau nggak berjalan sesuai harapan, semoga adekkk tetap ingat kalau adekkk itu berharga dan pantas mendapatkan hal-hal baik.</p>
+    <p>ABG mungkin nggak selalu bisa bikin semuanya sempurna, tapi ABG mau terus belajar buat lebih ngerti adekkk, dengerin cerita adekkk, dan menghargai hal-hal kecil tentang adekkk. Nggak harus selalu ada momen besar—bisa ngobrol, ketawa bareng, atau sekadar tahu adekkk baik-baik aja juga udah berarti.</p>
+    <p>Semoga tahun ini bawa lebih banyak cerita manis buat kita, yaa. Kita jalanin pelan-pelan, saling jaga, saling dukung, dan tetap jadi diri sendiri. Makasih udah hadir, Princess Kecill. Semoga banyak hal baik datang ke adekkk tahun ini.</p>
+    <p class="signature">Dari ABG, yang selalu mendoakan yang baik-baik buat adekkk. ♡</p>
+  </article>
+
+  <section>
+    <h2 class="photos-title">Princess Kecill, dalam 4 potret ♡</h2>
+    <p class="photos-sub">Empat foto kecil, buat mempermanis hadiah sederhana ini.</p>
+    <div class="gallery">
+      <div class="polaroid" style="--tilt:-2deg"><img class="photo" src="foto1.jpg" alt="Foto Princess Kecill 1"><div class="photo-caption">manis dengan caranya sendiri ✨</div></div>
+      <div class="polaroid" style="--tilt:2deg"><img class="photo" src="foto2.jpg" alt="Foto Princess Kecill 2"><div class="photo-caption">senyumnya punya cerita ♡</div></div>
+      <div class="polaroid" style="--tilt:1.5deg"><img class="photo" src="foto3.jpg" alt="Foto Princess Kecill 3"><div class="photo-caption">satu kenangan yang berharga</div></div>
+      <div class="polaroid" style="--tilt:-2deg"><img class="photo" src="foto4.jpg" alt="Foto Princess Kecill 4"><div class="photo-caption">tetap jadi adekkk yang bahagia 🌷</div></div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div style="font-size:25px;color:#f6d58a;margin-bottom:12px">✧ ✦ ✧</div>
+    Semoga 2027 memperlakukan adekkk dengan lembut.<br>
+    Happy New Year, Princess Kecill <span class="heart">♥</span><br>
+    <span style="opacity:.7">— ABG, dengan tulus.</span>
+  </footer>
+</main>
+
+<audio id="song" src="aku-milikmu.mp3" preload="auto" loop></audio>
+<div class="music-pill" id="musicPill">♫ Aku Milikmu <button id="musicToggle">Jeda</button></div>
+<script>
+  const openBtn = document.getElementById('openBtn');
+  const gift = document.getElementById('gift');
+  const letter = document.getElementById('letter');
+  const opening = document.getElementById('opening');
+  const song = document.getElementById('song');
+  const musicPill = document.getElementById('musicPill');
+  const musicToggle = document.getElementById('musicToggle');
+
+  openBtn.addEventListener('click', async () => {
+    gift.classList.add('open');
+    openBtn.disabled = true;
+    openBtn.textContent = 'Hadiah dibuka ♡';
+    // Mulai musik setelah interaksi pengguna agar tidak diblokir browser.
+    try {
+      song.volume = 0.72;
+      await song.play();
+      musicPill.classList.add('visible');
+      musicToggle.textContent = 'Jeda';
+    } catch (e) {
+      musicPill.classList.add('visible');
+      musicToggle.textContent = 'Putar';
+    }
+    window.setTimeout(() => {
+      letter.classList.add('visible');
+      letter.scrollIntoView({behavior:'smooth', block:'start'});
+    }, 950);
+  });
+
+  musicToggle.addEventListener('click', async () => {
+    if (song.paused) {
+      try { await song.play(); musicToggle.textContent = 'Jeda'; }
+      catch (e) { musicToggle.textContent = 'Putar'; }
+    } else {
+      song.pause();
+      musicToggle.textContent = 'Putar';
+    }
+  });
+
+  song.addEventListener('error', () => {
+    musicToggle.textContent = 'Cek MP3';
+    musicPill.title = 'Pastikan file aku-milikmu.mp3 ada di folder yang sama dengan index.html.';
+  });
+</script>
+</body>
+</html>
